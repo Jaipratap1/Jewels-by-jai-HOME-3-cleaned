@@ -1,0 +1,18 @@
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css');
+
+.hover-btn {
+  background: none;
+  transition: color 0.3s ease;
+}
+
+.hover-ruby:hover {
+  color: rgb(79, 0, 0);
+}
+
+.hover-emerald:hover {
+  color: rgb(19, 51, 18);
+}
+
+.hover-sapphire:hover {
+  color: rgb(2, 18, 67);
+}
